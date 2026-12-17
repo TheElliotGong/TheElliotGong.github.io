@@ -10,11 +10,24 @@
       },
       "description": {
         "about": "A full-stack, AI-powered mission-planning web app built for the IBM AI Builders Challenge (Space Exploration track). It parses free-text satellite mission descriptions into structured requirements, then filters, ranks, and explains trade-offs across a launch-vehicle catalog.",
-        "whatIDid": "Designed and shipped the entire app solo in about a week: a five-stage Parse to Filter to Rank to Explain to Improve pipeline on the Gemini Flash API with deterministic regex/template fallbacks, document upload with PDF/DOCX text extraction, six export formats, a persisted settings system, an in-memory rate limiter, and a 193-test Jest suite across 10 suites.",
-        "impact": "Turns a free-text mission description into a ranked, explained shortlist of launch vehicles. The test suite covers both the AI path and the deterministic fallback, so the app still works with no API key.",
+        "whatIDid": "Built the app solo in about a week with IBM Bob, an AI coding assistant, as the development partner: adapted the product-configurator pattern from the Copy Solutions internship, defined the scope and feature specs, set project rules Bob had to follow (including a no-API-key fallback for every AI step), and tested the app. Bob proposed the initial Parse to Filter to Rank to Explain to Improve pipeline and generated most of the code, UI, tests, and documentation; gaps found in testing led to PDF/DOCX document upload, clearer user-facing error messages, and Gemini model fixes.",
+        "impact": "Turns a free-text mission description into a ranked, explained shortlist of launch vehicles. Gemini handles the language steps while deterministic code filters and ranks, so recommendations stay predictable, and a 193-test Jest suite covers both the AI path and the fallback, so the app still works with no API key.",
         "teamSize": "Self",
         "projectLength": "1 week",
         "tools": "Next.js, React, TypeScript, Gemini Flash API, pdf-parse, mammoth, Jest, IBM Bob"
+      }
+    },
+    {
+      "name": "Credit Card Default Prediction",
+      "year": "2026",
+      "link": "https://github.com/TheElliotGong/Credit_Card_Default_Project",
+      "description": {
+        "about": "A four-person data science course project that predicts which credit card clients will miss their next payment, using the public UCI/Kaggle Default of Credit Card Clients dataset (30,000 clients).",
+        "whatIDid": "Voted team leader by my teammates and responsible for model training. Cleaned the data, engineered repayment-history and credit-utilization features, built the logistic regression baseline plus random forest and gradient boosting models, merged the team's sections, and ran the final feature-importance and demographic analysis. Teammates handled hyperparameter tuning, cross-validation, and the voting and stacking ensembles.",
+        "impact": "The team's best model, a stacking ensemble, reached 0.777 ROC AUC on held-out data and caught 63% of defaulters (my logistic regression baseline reached 0.760). Repayment history predicted default far better than demographics did.",
+        "teamSize": "4",
+        "projectLength": "Fall 2026 course project",
+        "tools": "Python, scikit-learn, pandas, NumPy, SciPy"
       }
     },
     {
